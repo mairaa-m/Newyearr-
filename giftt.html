@@ -1,0 +1,188 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <link rel="stylesheet" href="noo.html">
+    <link rel="stylesheet" href="yess.html">
+    <link rel="stylesheet" href="kiss.html">
+    <link rel="stylesheet" href="index.html">
+    <link rel="stylesheet" href="giftt.html">
+    <link rel="stylesheet" href="giftss.html">
+</head>
+<style>
+
+  /* Center everything */
+.container {
+  height: 100vh !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  text-align: center !important;
+  gap: 10px !important;
+  
+}
+
+/* Image with transparent background */
+.image {
+  width: 400px !important;
+  height: 600px !important;
+  object-fit: contain;   /* IMPORTANT for transparent PNG */
+  background: transparent !important;
+  margin-top: -150px !important;
+}
+
+/* Text */
+.text {
+  font-size: 42px;
+  font-weight: 700;
+  color: #ffffff;
+  text-align: center;
+  margin: 0 0 20px 0;
+  padding: 0 20px;
+  line-height: 1.25;
+
+   
+}
+
+
+/* Button group */
+.btn-group {
+  display: flex;
+  gap: 20px;
+}
+
+/* Pink Yes Button */
+.button-yes {
+  padding: 12px 35px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff4d8d, #ff7ab6);
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+.button-yes:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 77, 141, 0.4);
+}
+
+/* Pink No Button (outline) */
+.button-no {
+  padding: 12px 35px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: 2px solid #ff4d8d;
+  background: transparent;
+  color: #ff4d8d;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.button-no:hover {
+  background: #ff4d8d;
+  color: #fff;
+}
+/* Full page reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Video background */
+    .video-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: -1; /* behind everything */
+    }
+
+    .video-container video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Centered content */
+    .container {
+      position: relative;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+    }
+
+    /* Text styling */
+    .text {
+      font-size: 36px;
+      font-weight: bold;
+      color: white;
+      text-shadow: 0 0 10px rgba(0,0,0,0.6);
+    }
+
+    /* Button styling */
+    .button-no {
+      padding: 12px 35px;
+      font-size: 16px;
+      border-radius: 30px;
+      border: 2px solid #ff4d8d;
+      background: transparent;
+      color: #ff4d8d;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .button-no:hover {
+      background: #ff4d8d;
+      color: #fff;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+</style>
+<body>
+ 
+<div class="container">
+<div class="video-container">
+    <video autoplay muted loop>
+      <source src="855106-hd_1280_720_30fps.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+  </div>
+
+
+  <p class="text" text-style="bold">
+   Happy New Year Qtiee👀✨💕
+  </p>
+
+  <div class="btn-group" margin-bottom="1000px">
+  
+    <button class="button-no"><a href="index.html">Byee</a></button>
+  </div>
+</div>
+</body>
+</html>

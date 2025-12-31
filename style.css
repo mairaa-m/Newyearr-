@@ -1,0 +1,81 @@
+/* Remove page scroll */
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+/* Center everything */
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  
+}
+
+/* Image with transparent background */
+.image {
+  width: 400px;
+  height: 600px;
+  object-fit: contain;   /* IMPORTANT for transparent PNG */
+  background: transparent;
+  margin-top: -150px;
+}
+
+/* Text */
+.text {
+  font-size: 20px;
+  font-weight: 500;
+  color: black;
+  margin-top: -80px;
+}
+
+/* Button group */
+.btn-group {
+  display: flex;
+  gap: 20px;
+}
+
+/* Pink Yes Button */
+.button-yes {
+  padding: 12px 35px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff4d8d, #ff7ab6);
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+.button-yes:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 77, 141, 0.4);
+}
+
+/* Pink No Button (outline) */
+.button-no {
+  padding: 12px 35px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: 2px solid #ff4d8d;
+  background: transparent;
+  color: #ff4d8d;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.button-no:hover {
+  background: #ff4d8d;
+  color: #fff;
+}
+
+
+
